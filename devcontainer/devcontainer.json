@@ -1,0 +1,12 @@
+{
+  "name": "JavaScript Lab",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node",
+  "postCreateCommand": "npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}
